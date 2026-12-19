@@ -1,16 +1,34 @@
-# ClipBoard Pro
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="ClipBoard Pro — A premium macOS clipboard manager — history, pins, emoji and GIF picker, snippets, a global shortcut and auto-paste into any app." width="100%">
+</p>
 
-**Premium macOS clipboard manager** — history, pins, emoji/GIF picker, snippets, global shortcut, and auto-paste into any app.
+<h1 align="center">ClipBoard Pro</h1>
 
-[![Release](https://img.shields.io/github/v/release/Mostafijemon24/Clip-Board-Pro)](https://github.com/Mostafijemon24/Clip-Board-Pro/releases)
-[![Platform](https://img.shields.io/badge/platform-macOS%20(Apple%20Silicon)-blue)](https://github.com/Mostafijemon24/Clip-Board-Pro/releases)
-[![License](https://img.shields.io/badge/license-MIT-lightgrey)](#license)
+<p align="center">
+  <b>A premium macOS clipboard manager — history, pins, emoji and GIF picker, snippets, a global shortcut and auto-paste into any app.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mostafijemon24/ClipBoard-Pro-For-Mac/releases/latest"><img src="https://img.shields.io/github/v/release/Mostafijemon24/ClipBoard-Pro-For-Mac?color=F59E0B" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-000000?logo=apple" alt="macOS Apple Silicon">
+  <img src="https://img.shields.io/badge/Electron-35-47848F?logo=electron&logoColor=white" alt="Electron">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19">
+  <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT licence"></a>
+</p>
+
+<p align="center">
+  <a href="#download-macos-apple-silicon">Download</a> ·
+  <a href="#বাংলায়-দ্রুত-শুরু">বাংলা</a> ·
+  <a href="#build-from-source">Build from source</a> ·
+  <a href="#changelog">Changelog</a>
+</p>
 
 ---
 
 ## বাংলায় দ্রুত শুরু
 
-1. **[Releases](https://github.com/Mostafijemon24/Clip-Board-Pro/releases/latest)** থেকে `ClipBoard.Pro-1.2.1-arm64.dmg` ডাউনলোড করুন।
+1. **[Releases](https://github.com/Mostafijemon24/ClipBoard-Pro-For-Mac/releases/latest)** থেকে `ClipBoard.Pro-1.2.5-arm64.dmg` ডাউনলোড করুন।
 2. DMG খুলে **Applications** ফোল্ডারে অ্যাপ টেনে রাখুন।
 3. প্রথমবার খুলতে **Terminal** খুলে এই কমান্ড চালান:
    ```bash
@@ -35,8 +53,8 @@
 
 | File | Description |
 |------|-------------|
-| [**DMG Installer**](https://github.com/Mostafijemon24/Clip-Board-Pro/releases/download/v1.2.1/ClipBoard.Pro-1.2.1-arm64.dmg) | Recommended — drag to Applications |
-| [**ZIP Archive**](https://github.com/Mostafijemon24/Clip-Board-Pro/releases/download/v1.2.1/ClipBoard.Pro-1.2.1-arm64-mac.zip) | Portable `.app` bundle |
+| [**DMG Installer**](https://github.com/Mostafijemon24/ClipBoard-Pro-For-Mac/releases/download/v1.2.5/ClipBoard.Pro-1.2.5-arm64.dmg) | Recommended — drag to Applications |
+| [**ZIP Archive**](https://github.com/Mostafijemon24/ClipBoard-Pro-For-Mac/releases/download/v1.2.5/ClipBoard.Pro-1.2.5-arm64-mac.zip) | Portable `.app` bundle |
 
 > Requires **macOS 12+** on **Apple Silicon (M1/M2/M3)**. Intel Mac support may be added in a future release.
 
@@ -103,8 +121,8 @@
 ### Install dependencies
 
 ```bash
-git clone https://github.com/Mostafijemon24/Clip-Board-Pro.git
-cd Clip-Board-Pro
+git clone https://github.com/Mostafijemon24/ClipBoard-Pro-For-Mac.git
+cd ClipBoard-Pro-For-Mac
 npm install
 ```
 
@@ -131,8 +149,8 @@ npm run electron:build
 
 **Output:**
 ```
-release/ClipBoard Pro-1.2.1-arm64.dmg
-release/ClipBoard Pro-1.2.1-arm64-mac.zip
+release/ClipBoard Pro-1.2.5-arm64.dmg
+release/ClipBoard Pro-1.2.5-arm64-mac.zip
 release/mac-arm64/ClipBoard Pro.app
 ```
 
@@ -281,6 +299,23 @@ MIT © [Mostafij Emon](https://github.com/Mostafijemon24)
 
 ## Links
 
-- **Releases:** https://github.com/Mostafijemon24/Clip-Board-Pro/releases
-- **Issues:** https://github.com/Mostafijemon24/Clip-Board-Pro/issues
-- **Repository:** https://github.com/Mostafijemon24/Clip-Board-Pro
+- **Releases:** https://github.com/Mostafijemon24/ClipBoard-Pro-For-Mac/releases
+- **Issues:** https://github.com/Mostafijemon24/ClipBoard-Pro-For-Mac/issues
+- **Repository:** https://github.com/Mostafijemon24/ClipBoard-Pro-For-Mac
+
+---
+
+<div align="center">
+
+### Author
+
+**Md Mostafijur Rahman (Mostafij Emon)**<br>
+Lead Website Designer &amp; full-stack developer · Dhaka, Bangladesh
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mostafijemon.com-0D152C?style=flat-square)](https://mostafijemon.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Mostafijemon24-181717?style=flat-square&logo=github)](https://github.com/Mostafijemon24)
+[![Email](https://img.shields.io/badge/Email-hello%40mostafijemon.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@mostafijemon.com)
+
+If this project is useful to you, please give it a ⭐. It helps other people find it.
+
+</div>

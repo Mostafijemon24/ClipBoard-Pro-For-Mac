@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="ClipBoard Pro — A premium macOS clipboard manager — history, pins, emoji and GIF picker, snippets, a global shortcut and auto-paste into any app." width="100%">
+  <img src=".github/assets/banner.jpg" alt="ClipBoard Pro — A premium macOS clipboard manager — history, pins, emoji and GIF picker, snippets, a global shortcut and auto-paste into any app." width="100%">
 </p>
 
 <h1 align="center">ClipBoard Pro</h1>
